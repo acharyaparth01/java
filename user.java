@@ -19,4 +19,15 @@ public class user{
 		System.out.println("your height" +height+ "meters.");
 	}
 }
+/*
+enter your age:
+20
+enter your name:
+parth
+enter your height:
+6.6
+you are20years old.
+your nameparth.
+your height6.6meters.
+*/
 	
