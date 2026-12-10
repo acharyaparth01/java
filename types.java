@@ -11,6 +11,8 @@ public class types{
 	}
 }
 /*
+output
+
 a=10
 b=20.5
 c=Hello,word!
