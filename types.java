@@ -10,3 +10,9 @@ public class types{
 	System.out.println("total="+total);
 	}
 }
+/*
+a=10
+b=20.5
+c=Hello,word!
+total=30.5
+*/
