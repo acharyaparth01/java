@@ -20,6 +20,8 @@ public class user{
 	}
 }
 /*
+output 
+
 enter your age:
 20
 enter your name:
