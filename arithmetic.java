@@ -14,6 +14,8 @@ public class arithmetic{
 	}
 }
 /*
+output 
+
 inrerger :10
 float :12.2
 double :34.123456789
