@@ -13,3 +13,10 @@ public class arithmetic{
 	System.out.println("String :"+e);
 	}
 }
+/*
+inrerger :10
+float :12.2
+double :34.123456789
+char :a
+String :Hello,java!
+*/
