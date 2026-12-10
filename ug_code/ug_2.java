@@ -8,4 +8,4 @@ public class ug_1{
 	}
 }
 
-//ans:simple interest=1100.0	
+//output: simple interest=1100.0	
