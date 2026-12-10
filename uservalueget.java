@@ -10,6 +10,8 @@ public class uservalueget{
 }
 
 /*
+output
+
 enter your age:
 20
 you are 20 years old.
